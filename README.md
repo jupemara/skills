@@ -4,6 +4,7 @@
 
 ```sh
 gh skill install jupemara/skills merge-pr --agent claude-code --scope user
+gh skill install jupemara/skills handan --agent claude-code --scope user
 ```
 
 ## マージ先の repository に要る GitHub の設定
